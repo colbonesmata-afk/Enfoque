@@ -1,0 +1,19 @@
+ENFOQUE 2.0 — PWA
+
+PUBLICAR EN GITHUB PAGES
+1. Crea un repositorio público llamado enfoque.
+2. Descomprime el ZIP y sube los archivos a la raíz del repositorio. Conserva la carpeta icons/.
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+4. Abre la dirección HTTPS que GitHub Pages muestre cuando se publique.
+
+INSTALAR
+- iPhone: Safari > Compartir > Añadir a pantalla de inicio. Activa Abrir como app web si aparece.
+- CachyOS: Chrome o Chromium > menú > Instalar aplicación, si aparece.
+- Comprueba en Ajustes que la app esté lista para usarse sin conexión.
+
+PROBAR EN LINUX
+Desde la carpeta de index.html ejecuta: python3 -m http.server 8000
+Abre http://localhost:8000 en el mismo equipo.
+
+DATOS Y LIMITACIONES
+Para transferir datos de la versión anterior, exporta desde Ajustes e importa el JSON en la nueva dirección. Cada dispositivo guarda sus datos por separado. La app no bloquea otras apps ni webs; los avisos con la app suspendida o cerrada no están garantizados.
